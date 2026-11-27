@@ -98,3 +98,18 @@
 
 - příště
   - microbit projekty
+
+## 27.11.2026
+
+- výzva: diamant v želví grafice
+- microbit
+  - úvodní ukázka prostředí (reference, simulátor)
+  - vykreslování obrázků
+  - reagování na stisk tlačítek
+- práce na hře asteroidy
+  - práce s led gridem (5x5)
+  - pohyb hráče
+    - funkce move_right a move_left
+
+- příště 
+  - naprogramovat padající asteroid a kolize s hráčem
