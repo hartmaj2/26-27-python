@@ -113,3 +113,17 @@
 
 - příště 
   - naprogramovat padající asteroid a kolize s hráčem
+
+## 4.12.2026
+
+- spojená hodina
+
+- problém: Mikuláš musí seřadit krabice s bonbóny od nejtěžší po nejlehčí
+  - máme k dispozici jen dvouramennou váhu
+  - ve skupinkách vymýšlíme seřazovací algoritmus
+  - mluvčí skupinky pak prezentuje algoritmus zbytku třídy
+
+- dále program dle preference
+- většina pracuje na hře cookie clicker ve Scratchi
+- Dan - naruto hra
+- Tobi - dodělává hru na microbitu
