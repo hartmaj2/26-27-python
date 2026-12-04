@@ -1,0 +1,5 @@
+<!-- Local extension of the box artwork. MIT; see licenses/LICENCE. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <path fill="#aee683" stroke="#4b8726" stroke-width="12" d="M10 10 H246 V246 H10 Z"/>
+  <path d="M48 143 L89 91 L128 149 L169 91 L208 143" fill="none" stroke="#4b8726" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

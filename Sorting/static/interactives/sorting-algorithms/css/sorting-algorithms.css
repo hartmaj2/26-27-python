@@ -1,0 +1,74 @@
+.gu-mirror{-ms-filter:"progid:DXImageTransform.Microsoft.Alpha(Opacity=80)";filter:alpha(opacity=80);margin:0!important;opacity:.8;position:fixed!important;z-index:9999!important}.gu-hide{display:none!important}.gu-unselectable{-webkit-user-select:none!important;-moz-user-select:none!important;-ms-user-select:none!important;user-select:none!important}.gu-transit{-ms-filter:"progid:DXImageTransform.Microsoft.Alpha(Opacity=20)";filter:alpha(opacity=20);opacity:.2}.dashed-box{background-color:#fff;border:2px dashed #777}.square{height:30px;margin:.2em;max-width:30px;width:30px}@media (min-width:576px) and (max-width:767.98px){.square{height:54px;max-width:54px;width:54px}}@media (min-width:768px) and (max-width:991.98px){.square{height:72px;max-width:72px;width:72px}}@media (min-width:992px) and (max-width:1199.98px){.square{height:96px;max-width:96px;width:96px}}@media (min-width:1200px){.square{height:114px;max-width:114px;width:114px}}.sorting-box{display:none;height:100%;overflow:hidden;position:relative;-ms-touch-action:none;touch-action:none;width:100%}.sorting-box:last-child{display:block}.sorting-box{cursor:-webkit-grab;cursor:grab}.sorting-box.gu-mirror{cursor:-webkit-grabbing;cursor:grabbing}.box-img{z-index:2}.box-img,.item-weight{height:100%;overflow:hidden;padding:2px;position:absolute;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;width:100%}.item-weight{z-index:1}.gu-transit{opacity:.2!important}#eyecons{float:left}#scale{-webkit-transition:-webkit-transform 1s;transition:-webkit-transform 1s;transition:transform 1s;transition:transform 1s,-webkit-transform 1s}#check-order-result-text-correct,#check-order-result-text-incorrect{display:none}.point-left{-webkit-transform:rotate(0deg);transform:rotate(0deg)}.point-up{-webkit-transform:rotate(90deg);transform:rotate(90deg)}.point-right{-webkit-transform:rotate(180deg);transform:rotate(180deg)}.correct{color:#42ac00}.incorrect{color:#d50000}
+/* Sixteen boxes use smaller squares and gutters, with every row kept intact. */
+.advanced-mode { --advanced-box-size: 15px; }
+.advanced-mode .square {
+  width: var(--advanced-box-size);
+  max-width: var(--advanced-box-size);
+  height: var(--advanced-box-size);
+  margin: .1em;
+  flex-shrink: 0;
+}
+.advanced-mode .dashed-box { border-width: 1px; }
+.advanced-mode .box-img { padding: 1px; }
+@media (min-width: 576px) { .advanced-mode { --advanced-box-size: 26px; } }
+@media (min-width: 768px) { .advanced-mode { --advanced-box-size: 34px; } }
+@media (min-width: 992px) { .advanced-mode { --advanced-box-size: 46px; } }
+@media (min-width: 1200px) { .advanced-mode { --advanced-box-size: 54px; } }
+
+/* Markers fill the existing gaps without moving or resizing the cells. */
+.row-marker {
+  position: relative;
+  align-self: stretch;
+  flex: 1 1 0;
+  min-width: 0;
+  margin: .2em 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.row-marker::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 3px;
+  border-radius: 2px;
+  background: #3f51b5;
+  transform: translateX(-50%);
+  opacity: 0;
+}
+/* Include the cells' outer margins in the clickable gap. */
+.row-marker::after { content: ""; position: absolute; inset: 0 -.2em; }
+@media (hover: hover) { .row-marker:hover::before { opacity: .35; } }
+.row-marker:focus-visible { outline: 2px solid #3f51b5; outline-offset: 0; }
+.row-marker:focus-visible::before { opacity: .35; }
+.row-marker[aria-pressed="true"]::before { opacity: 1; }
+.advanced-mode .row-marker { margin-block: .1em; }
+.advanced-mode .row-marker::after { inset-inline: -.1em; }
+
+/* Weight hints follow each box, including its drag preview, while H is held. */
+.sorting-box { overflow: visible; }
+.box-weight-hint {
+  display: none;
+  position: absolute;
+  bottom: calc(100% + 4px);
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 3;
+  padding: 1px 2px;
+  background: #f8f9fa;
+  color: #212529;
+  font-size: .875rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.25;
+  white-space: nowrap;
+  pointer-events: none;
+}
+.weight-shortcut-active .box-weight-hint { display: block; }
+@media (max-width: 575.98px) {
+  .advanced-mode .box-weight-hint { padding: 0 1px; font-size: .75rem; }
+}
