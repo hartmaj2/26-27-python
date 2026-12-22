@@ -127,3 +127,17 @@
 - většina pracuje na hře cookie clicker ve Scratchi
 - Dan - naruto hra
 - Tobi - dodělává hru na microbitu
+
+## 11.12.2026
+
+- suplovaná hodina
+  - práce na vlastních projektech
+
+## 18.12.2026
+
+- testujeme, co dokáže do již hotové hry přidat AI copilot
+- ukazujeme si vývojové prostředí Godot
+  - přidání nové postavičky a jejího sprite (textura)
+  - přidání textury mapy (hřiště)
+  - přidání skriptu (chování postavy)
+  - přidání kamery
